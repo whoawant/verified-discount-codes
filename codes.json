@@ -1,0 +1,32 @@
+{
+  "dataset": "verified-discount-codes",
+  "maintainer": "WhoaWant",
+  "source": "https://whoawant.com/en/deals/",
+  "verified_at": "2026-12-19",
+  "notes": "Only verified codes are listed. Verification levels: A = checkout/link tested, B = merchant-confirmed, C = code confirmed but discount pending verification. Confirm the final amount at checkout before paying.",
+  "codes": [
+    {"merchant": "Saily", "code": "WHOAWANT", "type": "checkout_code", "discount": "US$5 off first order", "attribution": "pure_code", "verification_level": "A", "status": "verified", "checkout_test": {"date": "2026-12-19", "item": "Spain 3GB", "price_before_usd": 6.99, "price_after_usd": 1.99}, "note": "On orders over US$33.33 a 15% competitor code may be cheaper. Details: https://whoawant.com/deals/saily/"},
+    {"merchant": "Wanderly", "code": "WHOAWANT", "type": "checkout_code", "discount": "10% off", "attribution": "pure_code", "verification_level": "A", "status": "verified", "checkout_test": {"date": "2026-12-19", "item": "Japan eSIM 5GB / 7 days", "price_before_usd": 5.99, "price_after_usd": 5.39, "saved_usd": 0.60}},
+    {"merchant": "Roamify", "code": "WHOAWANT", "type": "checkout_code", "discount": "5% off", "attribution": "promo_link_required", "verification_level": "A", "status": "verified", "checkout_test": {"date": "2026-12-19", "item": "Japan unlimited / 15 days", "price_before_usd": 34.50, "price_after_usd": 32.77, "saved_usd": 1.73}, "note": "Attribution requires going through the promo link; the pure code alone does not earn commission."},
+    {"merchant": "FastMoss", "code": "WHOA62", "type": "checkout_code", "discount": "extra 10% off", "verification_level": "B", "status": "merchant_confirmed_checkout_test_pending", "note": "Confirmed by merchant email; checkout test still to be done."},
+    {"merchant": "AdsPower", "code": "WHOAWANT", "type": "share_link_prefilled_code", "discount": "pending verification", "verification_level": "C", "status": "discount_pending_verification", "note": "Code is prefilled via the share link; discount amount not yet verified after login. No percentage is claimed."},
+    {"merchant": "Cal.com", "code": null, "type": "referral_slug", "slug": "whoawant", "link": "https://refer.cal.com/whoawant", "discount": "20% off for 12 months when registering via the referral link", "verification_level": "A", "status": "link_verified", "note": "Not a checkout code. Terms per Cal.com affiliate page; the discount was not shown on the pricing page."},
+    {"merchant": "Julius AI", "code": "CHLOE50OFF", "type": "checkout_code", "discount": "50% off first month", "verification_level": "watchlist", "status": "watchlist", "note": "Usable, but not a unified WhoaWant code; a unified WHOAWANT code application is pending."}
+  ],
+  "esim_prices": {
+    "verified_at": "2026-12-19",
+    "currency": "USD",
+    "source": "https://whoawant.com/nomad/esim-compare/",
+    "note": "Single-country fixed-data plans, list prices before discount codes. Yesim is priced in EUR; USD figures move slightly with exchange rates.",
+    "plans_5gb": [
+      {"destination": "China mainland", "airalo": {"price_usd": 13.00, "validity_days": 15}, "yesim": {"price_usd": 12.10, "validity_days": 30, "per_gb_usd": 2.42}, "saily": {"price_usd": 15.99, "validity_days": 30, "per_gb_usd": 3.20}},
+      {"destination": "Japan", "airalo": {"price_usd": 9.00, "validity_days": 7}, "yesim": {"price_usd": 9.68, "validity_days": 30, "per_gb_usd": 1.94}, "saily": {"price_usd": 10.99, "validity_days": 30, "per_gb_usd": 2.20}},
+      {"destination": "Thailand", "airalo": {"price_usd": 7.00, "validity_days": 7}, "yesim": {"price_usd": 7.70, "validity_days": 30, "per_gb_usd": 1.54}, "saily": {"price_usd": 7.99, "validity_days": 30, "per_gb_usd": 1.60}}
+    ],
+    "checkout_tested": [
+      {"merchant": "Wanderly", "item": "Japan eSIM 5GB / 7 days", "code": "WHOAWANT", "price_before_usd": 5.99, "price_after_usd": 5.39},
+      {"merchant": "Roamify", "item": "Japan unlimited / 15 days", "code": "WHOAWANT", "price_before_usd": 34.50, "price_after_usd": 32.77},
+      {"merchant": "Saily", "item": "Spain 3GB", "code": "WHOAWANT", "price_before_usd": 6.99, "price_after_usd": 1.99}
+    ]
+  }
+}
