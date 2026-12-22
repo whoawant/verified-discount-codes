@@ -2,7 +2,7 @@
 
 A small, dated dataset of discount codes that were actually verified, maintained by [WhoaWant](https://whoawant.com/). Machine-readable data: [`codes.json`](codes.json). Live code board: <https://whoawant.com/en/deals/>.
 
-Last verified: **2026-12-19**. Only verified codes are listed — anything untested is labelled as such (levels B/C, watchlist), never presented as confirmed.
+Last updated: **2026-12-22** (per-code verification dates in the table and in `codes.json`). Only verified codes are listed — anything untested is labelled as such (levels B/C), never presented as confirmed.
 
 **Verification levels:** A = checkout/link tested · B = merchant-confirmed, checkout test pending · C = code confirmed, discount pending verification.
 
@@ -16,12 +16,24 @@ Last verified: **2026-12-19**. Only verified codes are listed — anything untes
 | FastMoss | `WHOA62` | Extra 10% off | B | Merchant-email confirmed; checkout test pending |
 | AdsPower | `WHOAWANT` | Pending verification (share-link prefilled) | C | Discount amount not yet verified — no percentage claimed |
 | Cal.com | referral slug `whoawant` | 20% off for 12 months via <https://refer.cal.com/whoawant> | A (link) | Not a checkout code; terms per Cal.com affiliate page, not shown on pricing page |
-| Julius AI | `CHLOE50OFF` | 50% off first month | Watchlist | Usable but not a unified WhoaWant code; unified `WHOAWANT` application pending |
+| Julius AI | `CHLOE50OFF` | 50% off first month (new users; renews at full price) | B | Merchant-confirmed 2026-12-18; not a unified WhoaWant code, rename pending. [Details](https://whoawant.com/en/deals/julius-ai-discount-code/) |
+| GigSky | `WHOAWANT15` | 15% off (excl. Inflight/North Sea; US$4 min; 1 order/user) | B | Merchant-confirmed 2026-12-20; click through to GigSky first, then enter the code — pure-code attribution not live. [Details](https://whoawant.com/en/deals/gigsky/) |
+| YonoSIM | `CHLOE-LUXE-B80C` | 10% off | B | Verified 2026-12-19 (Japan prices checked 2026-12-21); official page says code pays with or without a click, order-level confirmation pending; `WHOAWANT` rename ticket pending. [Details](https://whoawant.com/en/deals/yonosim/) |
+| AdGuard | `WHOAWANT40` | 40% off annual / 30% off lifetime, until 2027-01-03 | B | Merchant-issued 2026-12-21; matches public Christmas pricing, no stacking; pure-code attribution unconfirmed — go via link first |
+| AdGuard | `WHOAWANT55` | 55% off DNS annual Personal/Team, until 2027-01-03 | B | Merchant-issued 2026-12-21; pure-code attribution unconfirmed |
+| AdGuard | `WHOAWANT20` | 20% off DNS annual, until 2027-06-30 | B | Long-term code issued 2026-12-21 (use from 2027-01-04); pure-code attribution unconfirmed |
+| AdGuard | `WHOAWANT30` | 30% off AdBlocker all plans, until 2027-06-30 | B | Long-term code issued 2026-12-21 (use from 2027-01-04); pure-code attribution unconfirmed |
+| AdGuard | `WHOAWANT80` | 80% off VPN 2-year, until 2027-06-30 | B | Long-term code issued 2026-12-21; pure-code attribution unconfirmed |
+| ClickFunnels | `WHOAWANT` | Pending verification | C | Code issued; user discount amount not yet verified — no percentage claimed |
+| Multilogin | `WHOAWANT` | 20% off all monthly plans, until 2028-12-21 | B | Merchant-confirmed 2026-12-22; new-user first code use attributed to WhoaWant, link still recommended: <https://multilogin.com/?a_aid=WHOAWANT> |
+| Flodesk | `WHOAWANT` | 25% off for referred user | B | Referral code confirmed 2026-12-22; use link <https://flodesk.com/c/WHOAWANT>, pure-code attribution unconfirmed |
 
 Notes:
 
 - Saily: on orders over US$33.33 a 15% competitor code may beat the flat US$5. Details: <https://whoawant.com/deals/saily/>.
 - Roamify: go through the promo link for attribution; the pure code alone does not earn commission.
+- GigSky `WHOAWANT15`: same rule — click through first, then apply the code in the same session.
+- AdGuard Christmas codes (`WHOAWANT40`/`WHOAWANT55`) end 2027-01-03; from 2027-01-04 use the long-term codes (`WHOAWANT20`/`WHOAWANT30`/`WHOAWANT80`, until 2027-06-30).
 - Always confirm the final amount on the checkout page before paying — codes and prices change.
 
 ## eSIM prices — 5GB plans (verified 2026-12-19)
