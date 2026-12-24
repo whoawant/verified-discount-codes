@@ -2,298 +2,140 @@
   "dataset": "verified-discount-codes",
   "maintainer": "WhoaWant",
   "source": "https://whoawant.com/en/deals/",
-  "verified_at": "2026-12-22",
-  "notes": "Only verified codes are listed. Verification levels: A = checkout/link tested, B = merchant-confirmed, C = code confirmed but discount pending verification. Confirm the final amount at checkout before paying. Per-code verification dates are in each entry's verified_at field where known; the top-level date is the last dataset update.",
+  "updated": "2026-12-24",
+  "disclosure": "WhoaWant earns a commission from some of these links.",
   "codes": [
     {
-      "merchant": "Saily",
-      "code": "WHOAWANT",
-      "type": "checkout_code",
-      "discount": "US$5 off first order",
-      "attribution": "pure_code",
-      "verification_level": "A",
-      "status": "verified",
-      "checkout_test": {
-        "date": "2026-12-19",
-        "item": "Spain 3GB",
-        "price_before_usd": 6.99,
-        "price_after_usd": 1.99
-      },
-      "note": "On orders over US$33.33 a 15% competitor code may be cheaper. Details: https://whoawant.com/deals/saily/"
-    },
-    {
-      "merchant": "Wanderly",
-      "code": "WHOAWANT",
-      "type": "checkout_code",
-      "discount": "10% off",
-      "attribution": "pure_code",
-      "verification_level": "A",
-      "status": "verified",
-      "checkout_test": {
-        "date": "2026-12-19",
-        "item": "Japan eSIM 5GB / 7 days",
-        "price_before_usd": 5.99,
-        "price_after_usd": 5.39,
-        "saved_usd": 0.6
-      }
-    },
-    {
-      "merchant": "Roamify",
-      "code": "WHOAWANT",
-      "type": "checkout_code",
-      "discount": "5% off",
-      "attribution": "promo_link_required",
-      "verification_level": "A",
-      "status": "verified",
-      "checkout_test": {
-        "date": "2026-12-19",
-        "item": "Japan unlimited / 15 days",
-        "price_before_usd": 34.5,
-        "price_after_usd": 32.77,
-        "saved_usd": 1.73
-      },
-      "note": "Attribution requires going through the promo link; the pure code alone does not earn commission."
-    },
-    {
-      "merchant": "FastMoss",
-      "code": "WHOA62",
-      "type": "checkout_code",
-      "discount": "extra 10% off",
-      "verification_level": "B",
-      "status": "merchant_confirmed_checkout_test_pending",
-      "note": "Confirmed by merchant email; checkout test still to be done."
-    },
-    {
       "merchant": "AdsPower",
-      "code": "WHOAWANT",
-      "type": "share_link_prefilled_code",
-      "discount": "pending verification",
-      "verification_level": "C",
-      "status": "discount_pending_verification",
-      "note": "Code is prefilled via the share link; discount amount not yet verified after login. No percentage is claimed."
-    },
-    {
-      "merchant": "Cal.com",
-      "code": null,
-      "type": "referral_slug",
-      "slug": "whoawant",
-      "link": "https://refer.cal.com/whoawant",
-      "discount": "20% off for 12 months when registering via the referral link",
-      "verification_level": "A",
-      "status": "link_verified",
-      "note": "Not a checkout code. Terms per Cal.com affiliate page; the discount was not shown on the pricing page."
-    },
-    {
-      "merchant": "Julius AI",
-      "code": "CHLOE50OFF",
-      "type": "checkout_code",
-      "discount": "50% off first month",
-      "verification_level": "B",
-      "status": "merchant_confirmed",
-      "note": "50% off first month for new users; renews at full price. Not a unified WhoaWant code; a unified WHOAWANT code application is pending.",
-      "verified_at": "2026-12-18",
-      "whoawant_page": "https://whoawant.com/en/deals/julius-ai-discount-code/"
-    },
-    {
-      "merchant": "GigSky",
-      "code": "WHOAWANT15",
-      "type": "checkout_code",
-      "discount": "15% off, excl. Inflight and North Sea plans, US$4 minimum, 1 order per user",
-      "attribution": "promo_link_required",
-      "verification_level": "B",
-      "status": "merchant_confirmed",
-      "verified_at": "2026-12-20",
-      "whoawant_page": "https://whoawant.com/en/deals/gigsky/",
-      "note": "Merchant-confirmed by email 2026-12-20. Click through to GigSky first, then enter the code in the same session; pure-code attribution is not live."
-    },
-    {
-      "merchant": "YonoSIM",
-      "code": "CHLOE-LUXE-B80C",
-      "type": "checkout_code",
-      "discount": "10% off",
-      "attribution": "pure_code_per_official_page_order_unconfirmed",
-      "verification_level": "B",
-      "status": "merchant_confirmed",
-      "verified_at": "2026-12-19",
-      "whoawant_page": "https://whoawant.com/en/deals/yonosim/",
-      "note": "Official page states the code pays with or without a click (order-level confirmation pending). Unified WHOAWANT rename ticket YS-b4218db1ff pending; Japan prices checked 2026-12-21. Confirm the discount line shows at checkout."
-    },
-    {
-      "merchant": "AdGuard",
-      "code": "WHOAWANT40",
-      "type": "checkout_code",
-      "discount": "40% off annual / 30% off lifetime, until 2027-01-03",
-      "attribution": "unconfirmed_go_via_link_first",
-      "verification_level": "B",
-      "status": "merchant_issued_attribution_unconfirmed",
-      "verified_at": "2026-12-21",
-      "whoawant_page": "https://whoawant.com/en/deals/",
-      "note": "Issued by merchant ticket 2026-12-21. Matches public Christmas pricing, no stacking. Pure-code attribution unconfirmed: go via the link first, then enter the code. From 2027-01-04 use long-term codes WHOAWANT20/30/80."
-    },
-    {
-      "merchant": "AdGuard",
-      "code": "WHOAWANT55",
-      "type": "checkout_code",
-      "discount": "55% off DNS annual Personal/Team, until 2027-01-03",
-      "attribution": "unconfirmed_go_via_link_first",
-      "verification_level": "B",
-      "status": "merchant_issued_attribution_unconfirmed",
-      "verified_at": "2026-12-21",
-      "whoawant_page": "https://whoawant.com/en/deals/",
-      "note": "Issued by merchant ticket 2026-12-21. Pure-code attribution unconfirmed: go via the link first, then enter the code."
-    },
-    {
-      "merchant": "AdGuard",
-      "code": "WHOAWANT20",
-      "type": "checkout_code",
-      "discount": "20% off DNS annual, until 2027-06-30",
-      "attribution": "unconfirmed_go_via_link_first",
-      "verification_level": "B",
-      "status": "merchant_issued_attribution_unconfirmed",
-      "verified_at": "2026-12-21",
-      "whoawant_page": "https://whoawant.com/en/deals/",
-      "note": "Long-term code issued 2026-12-21; switch to this on 2027-01-04. Pure-code attribution unconfirmed."
-    },
-    {
-      "merchant": "AdGuard",
-      "code": "WHOAWANT30",
-      "type": "checkout_code",
-      "discount": "30% off AdBlocker all plans, until 2027-06-30",
-      "attribution": "unconfirmed_go_via_link_first",
-      "verification_level": "B",
-      "status": "merchant_issued_attribution_unconfirmed",
-      "verified_at": "2026-12-21",
-      "whoawant_page": "https://whoawant.com/en/deals/",
-      "note": "Long-term code issued 2026-12-21; switch to this on 2027-01-04. Pure-code attribution unconfirmed."
-    },
-    {
-      "merchant": "AdGuard",
-      "code": "WHOAWANT80",
-      "type": "checkout_code",
-      "discount": "80% off VPN 2-year, until 2027-06-30",
-      "attribution": "unconfirmed_go_via_link_first",
-      "verification_level": "B",
-      "status": "merchant_issued_attribution_unconfirmed",
-      "verified_at": "2026-12-21",
-      "whoawant_page": "https://whoawant.com/en/deals/",
-      "note": "Long-term code issued 2026-12-21. Pure-code attribution unconfirmed: go via the link first, then enter the code."
-    },
-    {
-      "merchant": "ClickFunnels",
-      "code": "WHOAWANT",
-      "type": "checkout_code",
-      "discount": "pending verification",
-      "attribution": "unconfirmed",
-      "verification_level": "C",
-      "status": "discount_pending_verification",
-      "verified_at": "2026-12-21",
-      "whoawant_page": "https://whoawant.com/en/deals/",
-      "note": "Code issued; user discount amount not yet verified, so no percentage is claimed. Dedicated WhoaWant page pending."
+      "code": "BLOGADS",
+      "discount": "Extra 5% off any paid plan",
+      "eligibility": "New and existing users",
+      "valid": "Until 31 Dec 2027",
+      "checked_by": "Published by the merchant",
+      "checked_at": "2026-12-24",
+      "page": "https://whoawant.com/en/deals/adspower-discount-code/",
+      "link": "https://whoawant.com/go/adspower"
     },
     {
       "merchant": "Multilogin",
       "code": "WHOAWANT",
-      "type": "checkout_code",
-      "discount": "20% off all monthly plans",
-      "attribution": "pure_code_new_user_first_use",
-      "verification_level": "B",
-      "status": "merchant_confirmed",
-      "verified_at": "2026-12-22",
-      "expiry": "2028-12-21",
-      "note": "Merchant confirmed 2026-12-22: link is primary attribution, but a new user entering WHOAWANT on first purchase is still attributed to WhoaWant. Link: https://multilogin.com/?a_aid=WHOAWANT"
+      "discount": "20% off monthly plans",
+      "eligibility": "New users, first purchase",
+      "valid": "Until 21 Dec 2028",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-22",
+      "page": "https://whoawant.com/en/deals/multilogin-coupon-code/",
+      "link": "https://whoawant.com/go/multilogin"
+    },
+    {
+      "merchant": "FastMoss",
+      "code": "WHOA62",
+      "discount": "Extra 10% off",
+      "eligibility": "Check the total at checkout",
+      "valid": "No end date given",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-18",
+      "page": "https://whoawant.com/en/deals/fastmoss-discount-code/",
+      "link": "https://whoawant.com/go/fastmoss"
     },
     {
       "merchant": "Flodesk",
       "code": "WHOAWANT",
-      "type": "referral_code",
-      "discount": "25% off for referred user",
-      "attribution": "promo_link_required",
-      "verification_level": "B",
-      "status": "merchant_confirmed",
-      "verified_at": "2026-12-22",
-      "note": "Referral link https://flodesk.com/c/WHOAWANT; pure-code attribution not confirmed in writing, use the link."
+      "discount": "25% off the first year",
+      "eligibility": "New members",
+      "valid": "No end date given",
+      "checked_by": "Shown on the merchant's sign-up page",
+      "checked_at": "2026-12-24",
+      "page": "https://whoawant.com/en/deals/flodesk-discount-code/",
+      "link": "https://whoawant.com/go/flodesk"
+    },
+    {
+      "merchant": "Julius AI",
+      "code": "CHLOE50OFF",
+      "discount": "50% off the first month",
+      "eligibility": "New users",
+      "valid": "No end date given",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-18",
+      "page": "https://whoawant.com/en/deals/julius-ai/",
+      "link": "https://whoawant.com/go/julius-ai"
+    },
+    {
+      "merchant": "Saily",
+      "code": "WHOAWANT",
+      "discount": "$5 off the first order",
+      "eligibility": "New customers",
+      "valid": "No end date given",
+      "checked_by": "Tried at checkout",
+      "checked_at": "2026-12-19",
+      "page": "https://whoawant.com/en/deals/saily/",
+      "link": "https://whoawant.com/go/saily"
+    },
+    {
+      "merchant": "Wanderly",
+      "code": "WHOAWANT",
+      "discount": "10% off",
+      "eligibility": "Check the total at checkout",
+      "valid": "No end date given",
+      "checked_by": "Tried at checkout",
+      "checked_at": "2026-12-22",
+      "page": "https://whoawant.com/en/deals/wanderly/",
+      "link": "https://whoawant.com/go/wanderly"
+    },
+    {
+      "merchant": "Roamify",
+      "code": "WHOAWANT",
+      "discount": "5% off",
+      "eligibility": "Open our link first",
+      "valid": "No end date given",
+      "checked_by": "Tried at checkout",
+      "checked_at": "2026-12-19",
+      "page": "https://whoawant.com/en/deals/roamify-coupon-code/",
+      "link": "https://whoawant.com/go/roamify"
+    },
+    {
+      "merchant": "GigSky",
+      "code": "WHOAWANT15",
+      "discount": "15% off",
+      "eligibility": "Once per user, $4 minimum, not in-flight or North Sea plans",
+      "valid": "No end date given",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-20",
+      "page": "https://whoawant.com/en/deals/gigsky/",
+      "link": "https://whoawant.com/go/gigsky"
+    },
+    {
+      "merchant": "YonoSIM",
+      "code": "CHLOE-LUXE-B80C",
+      "discount": "10% off",
+      "eligibility": "Check the total at checkout",
+      "valid": "No end date given",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-19",
+      "page": "https://whoawant.com/en/deals/yonosim/",
+      "link": "https://whoawant.com/go/yonosim"
+    },
+    {
+      "merchant": "AdGuard DNS",
+      "code": "WHOAWANT55",
+      "discount": "55% off yearly Personal or Team",
+      "eligibility": "DNS only",
+      "valid": "Until 3 Jan 2027",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-21",
+      "page": "https://whoawant.com/en/deals/adguard/",
+      "link": "https://whoawant.com/go/adguard"
+    },
+    {
+      "merchant": "AdGuard VPN",
+      "code": "WHOAWANT80",
+      "discount": "80% off the two-year plan",
+      "eligibility": "VPN only",
+      "valid": "Until 30 Jun 2027",
+      "checked_by": "Confirmed by the merchant",
+      "checked_at": "2026-12-21",
+      "page": "https://whoawant.com/en/deals/adguard/",
+      "link": "https://whoawant.com/go/adguard"
     }
-  ],
-  "esim_prices": {
-    "verified_at": "2026-12-19",
-    "currency": "USD",
-    "source": "https://whoawant.com/nomad/esim-compare/",
-    "note": "Single-country fixed-data plans, list prices before discount codes. Yesim is priced in EUR; USD figures move slightly with exchange rates.",
-    "plans_5gb": [
-      {
-        "destination": "China mainland",
-        "airalo": {
-          "price_usd": 13.0,
-          "validity_days": 15
-        },
-        "yesim": {
-          "price_usd": 12.1,
-          "validity_days": 30,
-          "per_gb_usd": 2.42
-        },
-        "saily": {
-          "price_usd": 15.99,
-          "validity_days": 30,
-          "per_gb_usd": 3.2
-        }
-      },
-      {
-        "destination": "Japan",
-        "airalo": {
-          "price_usd": 9.0,
-          "validity_days": 7
-        },
-        "yesim": {
-          "price_usd": 9.68,
-          "validity_days": 30,
-          "per_gb_usd": 1.94
-        },
-        "saily": {
-          "price_usd": 10.99,
-          "validity_days": 30,
-          "per_gb_usd": 2.2
-        }
-      },
-      {
-        "destination": "Thailand",
-        "airalo": {
-          "price_usd": 7.0,
-          "validity_days": 7
-        },
-        "yesim": {
-          "price_usd": 7.7,
-          "validity_days": 30,
-          "per_gb_usd": 1.54
-        },
-        "saily": {
-          "price_usd": 7.99,
-          "validity_days": 30,
-          "per_gb_usd": 1.6
-        }
-      }
-    ],
-    "checkout_tested": [
-      {
-        "merchant": "Wanderly",
-        "item": "Japan eSIM 5GB / 7 days",
-        "code": "WHOAWANT",
-        "price_before_usd": 5.99,
-        "price_after_usd": 5.39
-      },
-      {
-        "merchant": "Roamify",
-        "item": "Japan unlimited / 15 days",
-        "code": "WHOAWANT",
-        "price_before_usd": 34.5,
-        "price_after_usd": 32.77
-      },
-      {
-        "merchant": "Saily",
-        "item": "Spain 3GB",
-        "code": "WHOAWANT",
-        "price_before_usd": 6.99,
-        "price_after_usd": 1.99
-      }
-    ]
-  }
+  ]
 }
